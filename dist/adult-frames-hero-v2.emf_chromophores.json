@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "adult_female_ecorche",
+  "tissue_profile": "muscular",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.5717,
+      0.3823,
+      0.3276
+    ],
+    "p10_srgb": [
+      0.3451,
+      0.1608,
+      0.1216
+    ],
+    "p90_srgb": [
+      0.7765,
+      0.6196,
+      0.5608
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.3576,
+    "deoxyhemoglobin_fraction": 0.0835,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0371,
+    "melanin_lipofuscin_fraction": 0.1499,
+    "water_collagen_scattering_fraction": 0.4933
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

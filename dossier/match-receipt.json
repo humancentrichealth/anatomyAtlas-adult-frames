@@ -1,0 +1,945 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2",
+  "handoff_bytes": 109597,
+  "handoff_sha256": "72f3f7d6a9eacb1f00647b88ad316a5b3b4e19bf26a173249da084676a4536d5",
+  "checked_at": "2026-11-29T12:41:50.276809+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 526400,
+      "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+      "claimed": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7965063,
+      "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff",
+      "claimed": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 12889,
+      "sha256": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f",
+      "claimed": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "bytes": 379072,
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "claimed": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 562816,
+      "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+      "claimed": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7594399,
+      "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93",
+      "claimed": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 14954,
+      "sha256": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce",
+      "claimed": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce"
+    },
+    {
+      "path": "C:\\github\\anatomy\\working\\medical-atlas\\production-wave-62\\evidence\\packages\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "bytes": 344512,
+      "sha256": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191",
+      "claimed": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\author.py",
+      "bytes": 62583,
+      "sha256": "862feca7263bb7d65b2ecbf9d7ee92b5e6b1dd56c30b1a8e66eee739f801ae04",
+      "claimed": "862feca7263bb7d65b2ecbf9d7ee92b5e6b1dd56c30b1a8e66eee739f801ae04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 48623566,
+      "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+      "claimed": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.q42",
+      "bytes": 30498,
+      "sha256": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd",
+      "claimed": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\authorship.n3",
+      "bytes": 964,
+      "sha256": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422",
+      "claimed": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\cavity-iri-gate.json",
+      "bytes": 13418,
+      "sha256": "f79bd4a0f974a2d3c9c9065bae60d6c5f2558b9625169451307c9f47f4408e71",
+      "claimed": "f79bd4a0f974a2d3c9c9065bae60d6c5f2558b9625169451307c9f47f4408e71"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\compile-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.log",
+      "bytes": 1094,
+      "sha256": "00da44f9e5bde3038fcab99a228967442969aef4fae334a1114dceeb0c525bc9",
+      "claimed": "00da44f9e5bde3038fcab99a228967442969aef4fae334a1114dceeb0c525bc9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\compile-element.log",
+      "bytes": 827,
+      "sha256": "6e061f22132108bc068fa66cbe7247bc7860845006b1d6579b34ed32573429b5",
+      "claimed": "6e061f22132108bc068fa66cbe7247bc7860845006b1d6579b34ed32573429b5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\crosswalk-graph-rig-address-parity.json",
+      "bytes": 217268,
+      "sha256": "64ba8df8d634aa2a6a7365d7fd0ffbef51f9be5b11402ce555fb1c53a5705afd",
+      "claimed": "64ba8df8d634aa2a6a7365d7fd0ffbef51f9be5b11402ce555fb1c53a5705afd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\element.n3",
+      "bytes": 157068,
+      "sha256": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e",
+      "claimed": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\element.q42",
+      "bytes": 30498,
+      "sha256": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891",
+      "claimed": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1086,
+      "sha256": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799",
+      "claimed": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\element.shex",
+      "bytes": 464,
+      "sha256": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f",
+      "claimed": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+      "bytes": 572928,
+      "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4",
+      "claimed": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.q42",
+      "bytes": 30498,
+      "sha256": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd",
+      "claimed": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.sdfb",
+      "bytes": 344512,
+      "sha256": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af",
+      "claimed": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\datum-markers.vibe",
+      "bytes": 15009,
+      "sha256": "ed89c02a1cf7848047f3f6f81a2094f1d6108ddd8a034738e72b2dd71b71b72a",
+      "claimed": "ed89c02a1cf7848047f3f6f81a2094f1d6108ddd8a034738e72b2dd71b71b72a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\female-native-crosswalk.vibe",
+      "bytes": 131848,
+      "sha256": "dc067af1c37e3767e19fa336ecbdf23c27b5289ea0d491f3f3964d99fa44a237",
+      "claimed": "dc067af1c37e3767e19fa336ecbdf23c27b5289ea0d491f3f3964d99fa44a237"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\native-cuts.vibe",
+      "bytes": 1812,
+      "sha256": "67e69afcc46af7ee7832d84025488aba40962bbd4d736fb7bf575c4a52d23440",
+      "claimed": "67e69afcc46af7ee7832d84025488aba40962bbd4d736fb7bf575c4a52d23440"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\neural.vibe",
+      "bytes": 191738,
+      "sha256": "c5d4a02793fcd41e3c38d9b4bc54887dea853a570e9175516b0bfb3ce95d4135",
+      "claimed": "c5d4a02793fcd41e3c38d9b4bc54887dea853a570e9175516b0bfb3ce95d4135"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\peritoneal.vibe",
+      "bytes": 177443,
+      "sha256": "794e257a0b4223e496eaa8a53f025ed077bc48d5eee0cc9bb952761ca5f7921c",
+      "claimed": "794e257a0b4223e496eaa8a53f025ed077bc48d5eee0cc9bb952761ca5f7921c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authoring\\thoracic.vibe",
+      "bytes": 177439,
+      "sha256": "dd6cf580538fb64bbd0ea9ed3158e09576aa950b600e503457cbd25d17eb073e",
+      "claimed": "dd6cf580538fb64bbd0ea9ed3158e09576aa950b600e503457cbd25d17eb073e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\authorship.n3",
+      "bytes": 964,
+      "sha256": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422",
+      "claimed": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\exact\\coronal-acromial-acetabular-crosswalk.json",
+      "bytes": 1297,
+      "sha256": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131",
+      "claimed": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\exact\\midsagittal-whole-body-datum.json",
+      "bytes": 1290,
+      "sha256": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77",
+      "claimed": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\native-cavity-connectivity.json",
+      "bytes": 3806,
+      "sha256": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c",
+      "claimed": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\native-datum-marker-display-registration.json",
+      "bytes": 16699,
+      "sha256": "6649eb31aea5aa0dc95a0a448f5e957c2564a3408f034f2e7549c9f37433a44e",
+      "claimed": "6649eb31aea5aa0dc95a0a448f5e957c2564a3408f034f2e7549c9f37433a44e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\source-frame-registration.json",
+      "bytes": 60578,
+      "sha256": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea",
+      "claimed": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\diagnostics\\whole-male-field-landmark-coverage.json",
+      "bytes": 13959,
+      "sha256": "6b48ee836b50c469ad47b05a9d48948e04e0e03e76b2f2d4a59d29d05736dd35",
+      "claimed": "6b48ee836b50c469ad47b05a9d48948e04e0e03e76b2f2d4a59d29d05736dd35"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\element.n3",
+      "bytes": 157068,
+      "sha256": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e",
+      "claimed": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\element.q42",
+      "bytes": 30498,
+      "sha256": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891",
+      "claimed": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1086,
+      "sha256": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799",
+      "claimed": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\element.shex",
+      "bytes": 464,
+      "sha256": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f",
+      "claimed": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\datum-markers\\female-source-datum-markers.10d",
+      "bytes": 124416,
+      "sha256": "f1b10c14f0506d30ff56f113d2c509fc9693c335999248ac1a34a07993f01a7c",
+      "claimed": "f1b10c14f0506d30ff56f113d2c509fc9693c335999248ac1a34a07993f01a7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\datum-markers\\female-source-datum-markers.png",
+      "bytes": 8488,
+      "sha256": "012f5aa831aad01797838cdce2170c4fff3670841d6b4d346ceea34e337ebba3",
+      "claimed": "012f5aa831aad01797838cdce2170c4fff3670841d6b4d346ceea34e337ebba3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\datum-markers\\male-source-datum-markers.10d",
+      "bytes": 124352,
+      "sha256": "6a26a9c8f5cea9ef05de6955442c928ca45e535365770d008d867c35680697d8",
+      "claimed": "6a26a9c8f5cea9ef05de6955442c928ca45e535365770d008d867c35680697d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\datum-markers\\male-source-datum-markers.png",
+      "bytes": 8465,
+      "sha256": "3b97bd1fdb3e15fd3e570f6434cd6fc11a56275de0132d13aa3a9b1cc9e1d55c",
+      "claimed": "3b97bd1fdb3e15fd3e570f6434cd6fc11a56275de0132d13aa3a9b1cc9e1d55c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-native-crosswalk.10d",
+      "bytes": 533888,
+      "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63",
+      "claimed": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-native-pre-rig.10d",
+      "bytes": 514048,
+      "sha256": "cc47f31e039ad82467a41ac88e381db5a1cd098b96e9812b36566366b15448bc",
+      "claimed": "cc47f31e039ad82467a41ac88e381db5a1cd098b96e9812b36566366b15448bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-native-whole-trunk-field.sdfb",
+      "bytes": 379072,
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "claimed": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\bilateral-limb-registration-display.10d",
+      "bytes": 184384,
+      "sha256": "7f8e2b8ac5c8f672169cd4317a400374f9929afdc4cce8152d840dba414710e3",
+      "claimed": "7f8e2b8ac5c8f672169cd4317a400374f9929afdc4cce8152d840dba414710e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\left-lower-limb.10d",
+      "bytes": 34304,
+      "sha256": "eb37864e8ea6c4087be62f68cfa6b51d344d47cc438d6816592e6c41f4de1402",
+      "claimed": "eb37864e8ea6c4087be62f68cfa6b51d344d47cc438d6816592e6c41f4de1402"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\left-upper-limb.10d",
+      "bytes": 33920,
+      "sha256": "19c7a2445527a2c7b22ceb099f5e90993778a3cd9e8a5a486f447746263d0272",
+      "claimed": "19c7a2445527a2c7b22ceb099f5e90993778a3cd9e8a5a486f447746263d0272"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\registration-measurements.json",
+      "bytes": 2177,
+      "sha256": "2801667495a4045617940af6f7fe80b3583b461944df3cef18b416ef771dacb3",
+      "claimed": "2801667495a4045617940af6f7fe80b3583b461944df3cef18b416ef771dacb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\right-lower-limb.10d",
+      "bytes": 34304,
+      "sha256": "d1b6f5dbc56bdc5ea7a99ccd91af313697515076cdff2aecea0ceee68a205e56",
+      "claimed": "d1b6f5dbc56bdc5ea7a99ccd91af313697515076cdff2aecea0ceee68a205e56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\female-registration\\right-upper-limb.10d",
+      "bytes": 33664,
+      "sha256": "27a4db2c79bbcd2be103ad090b79fbbeb14b4337add44c8867ece5e44b5f8aa9",
+      "claimed": "27a4db2c79bbcd2be103ad090b79fbbeb14b4337add44c8867ece5e44b5f8aa9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 526400,
+      "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+      "claimed": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7965063,
+      "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff",
+      "claimed": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 12889,
+      "sha256": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f",
+      "claimed": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "bytes": 379072,
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "claimed": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 562816,
+      "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+      "claimed": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7594399,
+      "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93",
+      "claimed": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 14954,
+      "sha256": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce",
+      "claimed": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "bytes": 344512,
+      "sha256": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191",
+      "claimed": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\female-element.n3",
+      "bytes": 25603,
+      "sha256": "5b5768c3edb925e7d8379d9e8972107c3b3bdeda484b4cfefc620e243e5e389a",
+      "claimed": "5b5768c3edb925e7d8379d9e8972107c3b3bdeda484b4cfefc620e243e5e389a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\frames\\original\\male-element.n3",
+      "bytes": 25314,
+      "sha256": "4f449619f1669085fc1b74f04273a5fb18f327ca95f79a0346f20eaf3add9598",
+      "claimed": "4f449619f1669085fc1b74f04273a5fb18f327ca95f79a0346f20eaf3add9598"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 2568,
+      "sha256": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d",
+      "claimed": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\neural-section-source.10d",
+      "bytes": 553088,
+      "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad",
+      "claimed": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\neural.sdfb",
+      "bytes": 344512,
+      "sha256": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af",
+      "claimed": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\ontology-labels.json",
+      "bytes": 2521,
+      "sha256": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba",
+      "claimed": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 389,
+      "sha256": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420",
+      "claimed": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\peritoneal-section-source.10d",
+      "bytes": 528896,
+      "sha256": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0",
+      "claimed": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\peritoneal.sdfb",
+      "bytes": 320320,
+      "sha256": "e3e2d3f9d7bdfa8540a1010588e9e2ba352967243a52e9f6817bbd84be65b264",
+      "claimed": "e3e2d3f9d7bdfa8540a1010588e9e2ba352967243a52e9f6817bbd84be65b264"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\sections\\axial-thoracic-pelvic-registration.json",
+      "bytes": 1298,
+      "sha256": "87ce5f9b94aa00eca6e889f9eb50088d7f7da44d3435e2b01ae4019d7f44df6d",
+      "claimed": "87ce5f9b94aa00eca6e889f9eb50088d7f7da44d3435e2b01ae4019d7f44df6d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\sections\\coronal-acromial-acetabular-crosswalk-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859",
+      "claimed": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\sections\\midsagittal-whole-body-datum-oblique-cranial.json",
+      "bytes": 1334,
+      "sha256": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85",
+      "claimed": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\species.md",
+      "bytes": 2706,
+      "sha256": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527",
+      "claimed": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\thoracic-section-source.10d",
+      "bytes": 565760,
+      "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25",
+      "claimed": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\export\\thoracic.sdfb",
+      "bytes": 357184,
+      "sha256": "3c9f5d763e3cda364486566b0de3d1726d7edcd72279fb0b02de2080db64be20",
+      "claimed": "3c9f5d763e3cda364486566b0de3d1726d7edcd72279fb0b02de2080db64be20"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 2568,
+      "sha256": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d",
+      "claimed": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-cranial-cavity-uberon.log",
+      "bytes": 234,
+      "sha256": "49ad6e8c3f0efb442016594a65417b6f107d6f4381b76775410078e42686b878",
+      "claimed": "49ad6e8c3f0efb442016594a65417b6f107d6f4381b76775410078e42686b878"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-cranial-cavity.log",
+      "bytes": 234,
+      "sha256": "ef12fa6b979cd800d8966fa70a20cb38257c2a62adba852cc7ed0ddc2a7f7976",
+      "claimed": "ef12fa6b979cd800d8966fa70a20cb38257c2a62adba852cc7ed0ddc2a7f7976"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-labels.json",
+      "bytes": 2521,
+      "sha256": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba",
+      "claimed": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-peritoneal-cavity.log",
+      "bytes": 240,
+      "sha256": "014d6aac5dc47d19898423551115d570edff95e71ddd0963c1b740ac03975912",
+      "claimed": "014d6aac5dc47d19898423551115d570edff95e71ddd0963c1b740ac03975912"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-thoracic-cavity-uberon.log",
+      "bytes": 236,
+      "sha256": "b6d93ed2a6c67369c9246ec56002de9974074b5fc327ebc0e03b59e1d3773016",
+      "claimed": "b6d93ed2a6c67369c9246ec56002de9974074b5fc327ebc0e03b59e1d3773016"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-thoracic-cavity.log",
+      "bytes": 236,
+      "sha256": "654c18cca4b7463dc3419fa41dacbf49bc891f0c3c4f3f4a54b7bcc2870474de",
+      "claimed": "654c18cca4b7463dc3419fa41dacbf49bc891f0c3c4f3f4a54b7bcc2870474de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-vertebral-canal-uberon.log",
+      "bytes": 236,
+      "sha256": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526",
+      "claimed": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\ontology-vertebral-canal.log",
+      "bytes": 236,
+      "sha256": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd",
+      "claimed": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 389,
+      "sha256": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420",
+      "claimed": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\physical-skl2-cbld-frames.json",
+      "bytes": 54501,
+      "sha256": "46c29df146c044b47201d77297f81b07bc7139ad4633a93d5d78a678f32f8c1e",
+      "claimed": "46c29df146c044b47201d77297f81b07bc7139ad4633a93d5d78a678f32f8c1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 361992,
+      "sha256": "dbac2dd36f50b806f1eb020200fc0d9da0999c687e13b1527c0b7e3af76941c3",
+      "claimed": "dbac2dd36f50b806f1eb020200fc0d9da0999c687e13b1527c0b7e3af76941c3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview\\index.html",
+      "bytes": 1340323,
+      "sha256": "2661b0721044a28a1cf69f96a5214804ade92b48f0b429bf6efc4fe3d76cb1d5",
+      "claimed": "2661b0721044a28a1cf69f96a5214804ade92b48f0b429bf6efc4fe3d76cb1d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3914,
+      "sha256": "ab86597c7e0eed038c122541f43f1f802a083d7902f9fcd741687ad5003bfd6b",
+      "claimed": "ab86597c7e0eed038c122541f43f1f802a083d7902f9fcd741687ad5003bfd6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 250930,
+      "sha256": "fb6db9a5c24cd11a4693b71c99faae390ff40338aa2e1325f403c04788851aee",
+      "claimed": "fb6db9a5c24cd11a4693b71c99faae390ff40338aa2e1325f403c04788851aee"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 375077,
+      "sha256": "6b88cc519545db964605f40e0af90be52b0b66b790f899515006ac3af0d392c6",
+      "claimed": "6b88cc519545db964605f40e0af90be52b0b66b790f899515006ac3af0d392c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\preview.log",
+      "bytes": 124,
+      "sha256": "151400c4490c34a98d989811e7f09876ba92949a23767415b6cdd60fc4ed16cf",
+      "claimed": "151400c4490c34a98d989811e7f09876ba92949a23767415b6cdd60fc4ed16cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\produce.log",
+      "bytes": 414,
+      "sha256": "3285cf27f7eca75bc72cae65a4a608c981d1b518ce49a60de556ca610a7f282c",
+      "claimed": "3285cf27f7eca75bc72cae65a4a608c981d1b518ce49a60de556ca610a7f282c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\reopen.log",
+      "bytes": 428,
+      "sha256": "e2574aeff46c375809da9701bb859d3666f5e98ba403a2b01f10ff5a060e354f",
+      "claimed": "e2574aeff46c375809da9701bb859d3666f5e98ba403a2b01f10ff5a060e354f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\source.vibe",
+      "bytes": 5241,
+      "sha256": "02260d1da67c966f9328628856d3c06bf0a7aad044716d7db007bbe7c6e60e5e",
+      "claimed": "02260d1da67c966f9328628856d3c06bf0a7aad044716d7db007bbe7c6e60e5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-cavities.log",
+      "bytes": 1197,
+      "sha256": "de0e66cc46e66aa49bcbac0cdd34b6148b18794a3f1fce6b470f4682efa58406",
+      "claimed": "de0e66cc46e66aa49bcbac0cdd34b6148b18794a3f1fce6b470f4682efa58406"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-forward.log",
+      "bytes": 39279,
+      "sha256": "6d1191227fd0a9749d062f0c4eeef141202c48f5db3c0330986e6f1a39b14b05",
+      "claimed": "6d1191227fd0a9749d062f0c4eeef141202c48f5db3c0330986e6f1a39b14b05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-pairs.log",
+      "bytes": 25967,
+      "sha256": "566551daf0f901d728fa7609e4371a53e13a7051def98733516550bbf5120dc4",
+      "claimed": "566551daf0f901d728fa7609e4371a53e13a7051def98733516550bbf5120dc4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-reverse.log",
+      "bytes": 19559,
+      "sha256": "d0954138a96123c244d5ae92faec35ac55b4e742d51c86914f50999e0f539f2e",
+      "claimed": "d0954138a96123c244d5ae92faec35ac55b4e742d51c86914f50999e0f539f2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-sections.log",
+      "bytes": 3479,
+      "sha256": "5e80f2ab539d5fb88674a304b14511a23a312429e467e0f0838b2dad75efc7a1",
+      "claimed": "5e80f2ab539d5fb88674a304b14511a23a312429e467e0f0838b2dad75efc7a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-element-cavities.log",
+      "bytes": 1108,
+      "sha256": "cc7235614300695c84672cf885f7d11c867c3324f0da677b1c6892b1b58c2161",
+      "claimed": "cc7235614300695c84672cf885f7d11c867c3324f0da677b1c6892b1b58c2161"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-element-forward.log",
+      "bytes": 39190,
+      "sha256": "44196bcac6b87bb05030456fc9d412c0d6607b6003fe913bf984e29fb8aecbbf",
+      "claimed": "44196bcac6b87bb05030456fc9d412c0d6607b6003fe913bf984e29fb8aecbbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-element-pairs.log",
+      "bytes": 25878,
+      "sha256": "952b2397a7fef02190449e66c032a8285e90a1029a306795262167f6c72b7ebc",
+      "claimed": "952b2397a7fef02190449e66c032a8285e90a1029a306795262167f6c72b7ebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-element-reverse.log",
+      "bytes": 19470,
+      "sha256": "d768c39e58f437a31ae15c957a2774ae9b4118c4667c67f3a4748e527b01857d",
+      "claimed": "d768c39e58f437a31ae15c957a2774ae9b4118c4667c67f3a4748e527b01857d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\sparql-element-sections.log",
+      "bytes": 3390,
+      "sha256": "5fea914654f2f0b2a82fc0f06201ba8b1942584d91bcaf7f5ea808a3d0597c1c",
+      "claimed": "5fea914654f2f0b2a82fc0f06201ba8b1942584d91bcaf7f5ea808a3d0597c1c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\species.md",
+      "bytes": 2706,
+      "sha256": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527",
+      "claimed": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 48623566,
+      "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+      "claimed": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\validate.log",
+      "bytes": 7332,
+      "sha256": "8045e048eee31d52f64dfcb6652099e5c5c7339643322fdb8ffbab5950dfed52",
+      "claimed": "8045e048eee31d52f64dfcb6652099e5c5c7339643322fdb8ffbab5950dfed52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\validation-receipt.json",
+      "bytes": 3898,
+      "sha256": "4ec5eda18abc4536a0023fae280cac84bcb45ca12b4769b24bec0f1c505fa41e",
+      "claimed": "4ec5eda18abc4536a0023fae280cac84bcb45ca12b4769b24bec0f1c505fa41e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\verify.log",
+      "bytes": 3267,
+      "sha256": "e140af409f27374ff004fb36791a64e31be22a1e3464fcf797afacea9f16d76c",
+      "claimed": "e140af409f27374ff004fb36791a64e31be22a1e3464fcf797afacea9f16d76c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-registered-preview\\front-view-assumed.png",
+      "bytes": 343858,
+      "sha256": "7a427a08fcd4a341323d7265c902e6a1a0380f4b5526af30a584246489a45a86",
+      "claimed": "7a427a08fcd4a341323d7265c902e6a1a0380f4b5526af30a584246489a45a86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-registered-preview\\side-view-assumed.png",
+      "bytes": 234165,
+      "sha256": "1cf0ae0f45a6cfb6977e6ab1e6cc60195341a56067a28b8f7277079b7b219176",
+      "claimed": "1cf0ae0f45a6cfb6977e6ab1e6cc60195341a56067a28b8f7277079b7b219176"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-registered-preview\\three-quarter-view-assumed.png",
+      "bytes": 365856,
+      "sha256": "66540438fd2ec33e9212f68f275791ba1a2c9dbfa06d583c80cb81b00b64696c",
+      "claimed": "66540438fd2ec33e9212f68f275791ba1a2c9dbfa06d583c80cb81b00b64696c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cavity-connectivity.json",
+      "bytes": 3806,
+      "sha256": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c",
+      "claimed": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\source-frame-registration.json",
+      "bytes": 60578,
+      "sha256": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea",
+      "claimed": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-exact-field-preservation.json",
+      "bytes": 2872,
+      "sha256": "e1d3390faba405c6fcf9686d85832bae1bd44857817b9cbd9d9db3b573029848",
+      "claimed": "e1d3390faba405c6fcf9686d85832bae1bd44857817b9cbd9d9db3b573029848"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\two-frame-native-state-parity.json",
+      "bytes": 2641,
+      "sha256": "da22f70f8ba1f6994c3827890c9a7788e53a49f9ed4033946263a0ccc8b25e55",
+      "claimed": "da22f70f8ba1f6994c3827890c9a7788e53a49f9ed4033946263a0ccc8b25e55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\independent-primary-geometry-probe\\triangle-crossings.json",
+      "bytes": 383,
+      "sha256": "25e04d72e4e03ef3c609918d1326e358cfd0166db8703d48c07bde30a81acfc3",
+      "claimed": "25e04d72e4e03ef3c609918d1326e358cfd0166db8703d48c07bde30a81acfc3"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-seal\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 1587447,
+      "sha256": "32753f48425f7e0cca399ced2a06141aa32fe9c0b8924368900c702179d6eb5e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cuts\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 1700469,
+      "sha256": "10db3388972cccd6ea3cfb98eb0006b9ed6130bc613c414cfaffc93b9686e5d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-datum-plates\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 309625,
+      "sha256": "4fad580eea73c1b59a332932fb0f8fd4557e6af37b7328d8617e7d173d3dd17a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-neural\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 2038591,
+      "sha256": "f71746a280d1e810c919e60ef2f3fe3376e7087364bce5706cbc4b0c203cc00e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-peritoneal\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 1050190,
+      "sha256": "aef07e50bba9bdf48d9a8b39c5db5f10ab1b55c6e118240edb88eb2d93e18c76"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-thoracic\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "bytes": 1123908,
+      "sha256": "dc52ee9452612214376b0f278eb8d1a7804e47950f219b6e3d1d94af378eb361"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7965063,
+      "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "bytes": 7594399,
+      "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-thoracic\\export\\thoracic-section-source.10d",
+      "bytes": 565760,
+      "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-peritoneal\\export\\peritoneal-section-source.10d",
+      "bytes": 528896,
+      "sha256": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-neural\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+      "bytes": 572928,
+      "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\seal-neural\\export\\neural-section-source.10d",
+      "bytes": 553088,
+      "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-datum-plates\\export\\female-source-datum-markers.10d",
+      "bytes": 124416,
+      "sha256": "f1b10c14f0506d30ff56f113d2c509fc9693c335999248ac1a34a07993f01a7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-datum-plates\\export\\male-source-datum-markers.10d",
+      "bytes": 124352,
+      "sha256": "6a26a9c8f5cea9ef05de6955442c928ca45e535365770d008d867c35680697d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-seal\\export\\female-native-crosswalk.10d",
+      "bytes": 533888,
+      "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\female-native-seal\\export\\female-native-pre-rig.10d",
+      "bytes": 514048,
+      "sha256": "cc47f31e039ad82467a41ac88e381db5a1cd098b96e9812b36566366b15448bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+      "bytes": 572928,
+      "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\neural-section-source.10d",
+      "bytes": 553088,
+      "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\peritoneal-section-source.10d",
+      "bytes": 528896,
+      "sha256": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\thoracic-section-source.10d",
+      "bytes": 565760,
+      "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-native-crosswalk.10d",
+      "bytes": 533888,
+      "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-native-pre-rig.10d",
+      "bytes": 514048,
+      "sha256": "cc47f31e039ad82467a41ac88e381db5a1cd098b96e9812b36566366b15448bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\datum-markers\\female-source-datum-markers.10d",
+      "bytes": 124416,
+      "sha256": "f1b10c14f0506d30ff56f113d2c509fc9693c335999248ac1a34a07993f01a7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\datum-markers\\male-source-datum-markers.10d",
+      "bytes": 124352,
+      "sha256": "6a26a9c8f5cea9ef05de6955442c928ca45e535365770d008d867c35680697d8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-registration\\bilateral-limb-registration-display.10d",
+      "bytes": 184384,
+      "sha256": "7f8e2b8ac5c8f672169cd4317a400374f9929afdc4cce8152d840dba414710e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-registration\\left-lower-limb.10d",
+      "bytes": 34304,
+      "sha256": "eb37864e8ea6c4087be62f68cfa6b51d344d47cc438d6816592e6c41f4de1402"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-registration\\left-upper-limb.10d",
+      "bytes": 33920,
+      "sha256": "19c7a2445527a2c7b22ceb099f5e90993778a3cd9e8a5a486f447746263d0272"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-registration\\right-lower-limb.10d",
+      "bytes": 34304,
+      "sha256": "d1b6f5dbc56bdc5ea7a99ccd91af313697515076cdff2aecea0ceee68a205e56"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\female-registration\\right-upper-limb.10d",
+      "bytes": 33664,
+      "sha256": "27a4db2c79bbcd2be103ad090b79fbbeb14b4337add44c8867ece5e44b5f8aa9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 526400,
+      "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "bytes": 562816,
+      "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.q42",
+      "bytes": 30498,
+      "sha256": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 30498,
+      "sha256": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 12889,
+      "sha256": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\frames\\original\\adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "bytes": 14954,
+      "sha256": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cuts\\export\\sections\\midsagittal-whole-body-datum-oblique-cranial.json",
+      "bytes": 1334,
+      "sha256": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cuts\\export\\diagnostics\\exact\\midsagittal-whole-body-datum.json",
+      "bytes": 1290,
+      "sha256": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\sections\\midsagittal-whole-body-datum-oblique-cranial.json",
+      "bytes": 1334,
+      "sha256": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\diagnostics\\exact\\midsagittal-whole-body-datum.json",
+      "bytes": 1290,
+      "sha256": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cuts\\export\\sections\\coronal-acromial-acetabular-crosswalk-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\native-a\\native-cuts\\export\\diagnostics\\exact\\coronal-acromial-acetabular-crosswalk.json",
+      "bytes": 1297,
+      "sha256": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\sections\\coronal-acromial-acetabular-crosswalk-oblique-thoracic.json",
+      "bytes": 1345,
+      "sha256": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical\\strict\\export\\diagnostics\\exact\\coronal-acromial-acetabular-crosswalk.json",
+      "bytes": 1297,
+      "sha256": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

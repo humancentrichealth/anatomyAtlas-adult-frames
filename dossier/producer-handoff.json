@@ -1,0 +1,2086 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "job": "ADULT-FRAMES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+  "producer": "w67-p7-adult-frames-crosswalk",
+  "candidateRun": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2\\canonical",
+  "package": {
+    "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+    "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+    "bytes": 48623566
+  },
+  "strict": {
+    "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/strict/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+    "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+    "bytes": 48623566
+  },
+  "reopenMatch": true,
+  "primary": {
+    "meshTriangles": 21856,
+    "meshVertices": 10936,
+    "coordinateWeldedVertices": 10936,
+    "coordinateWeldedEdges": 32784,
+    "coordinateWeldedEulerCharacteristic": 8,
+    "hasHolo": true,
+    "hasSdfb": true,
+    "hasCbld": true,
+    "hasSkl2": true,
+    "hasAref": false,
+    "boundaryEdges": 0,
+    "nonmanifoldEdges": 0,
+    "unbalancedEdges": 0,
+    "degenerateFaces": 0,
+    "shells": [
+      {
+        "triangles": 16800,
+        "signedSixVolumeQuantized": 266995990102351
+      },
+      {
+        "triangles": 1216,
+        "signedSixVolumeQuantized": -19226027471573
+      },
+      {
+        "triangles": 1472,
+        "signedSixVolumeQuantized": -17784929130584
+      },
+      {
+        "triangles": 2368,
+        "signedSixVolumeQuantized": -4462202122417
+      }
+    ]
+  },
+  "rigStates": {
+    "male": {
+      "path": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+        "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4",
+        "bytes": 572928
+      },
+      "entries": 49,
+      "nativeRigCoordinates": "Not present in descriptor; use verified Q42 datum extension.",
+      "cbldNquinCount": 160,
+      "addresses": {
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2": {
+          "slot": 0,
+          "qHash": "0x9c7b08e23dddd9",
+          "parentSlot": 65535,
+          "exactStringTable": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame": {
+          "slot": 1,
+          "qHash": "0x9a894f8b93e7c3",
+          "parentSlot": 0,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pelvic-origin": {
+          "slot": 2,
+          "qHash": "0xff46f09cb37c050",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-lumbar-axis": {
+          "slot": 3,
+          "qHash": "0xe6ddd601bce8879",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-thoracic-axis": {
+          "slot": 4,
+          "qHash": "0xec7c35250c853af",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-cervical-axis": {
+          "slot": 5,
+          "qHash": "0xae914da6c0e4327",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pubic-symphysis": {
+          "slot": 6,
+          "qHash": "0x3c713d786b9aad3",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-sacral-promontory": {
+          "slot": 7,
+          "qHash": "0xaea1a84c0fd584a",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acromion": {
+          "slot": 8,
+          "qHash": "0xf65e48558d09566",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-humeral-head": {
+          "slot": 9,
+          "qHash": "0x59a25357115bc93",
+          "parentSlot": 8,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-elbow": {
+          "slot": 10,
+          "qHash": "0x4b4d8e1c833bedd",
+          "parentSlot": 9,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-wrist": {
+          "slot": 11,
+          "qHash": "0x3253584c16ecae9",
+          "parentSlot": 10,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acetabulum": {
+          "slot": 12,
+          "qHash": "0x7fa958b35a62a57",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-knee": {
+          "slot": 13,
+          "qHash": "0xb58a8a246a2589d",
+          "parentSlot": 12,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-ankle": {
+          "slot": 14,
+          "qHash": "0x944830ce0f40d89",
+          "parentSlot": 13,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-foot": {
+          "slot": 15,
+          "qHash": "0x4b49e375e142396",
+          "parentSlot": 14,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acromion": {
+          "slot": 16,
+          "qHash": "0x9bea44cacf82b7f",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-humeral-head": {
+          "slot": 17,
+          "qHash": "0xe2fa9f14c3a3ace",
+          "parentSlot": 16,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-elbow": {
+          "slot": 18,
+          "qHash": "0xbe1f464dc659002",
+          "parentSlot": 17,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-wrist": {
+          "slot": 19,
+          "qHash": "0xe09d04f6ad35d1a",
+          "parentSlot": 18,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acetabulum": {
+          "slot": 20,
+          "qHash": "0x6a3c90c83953b06",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-knee": {
+          "slot": 21,
+          "qHash": "0x62e6cc8296e854c",
+          "parentSlot": 20,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-ankle": {
+          "slot": 22,
+          "qHash": "0x68c686d6b53b2c2",
+          "parentSlot": 21,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-foot": {
+          "slot": 23,
+          "qHash": "0x61ec66ef8acf00f",
+          "parentSlot": 22,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame": {
+          "slot": 24,
+          "qHash": "0xb052a7b5141a3de",
+          "parentSlot": 0,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-pelvic-origin": {
+          "slot": 25,
+          "qHash": "0xe3ffe793dd35fd9",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-lumbar-axis": {
+          "slot": 26,
+          "qHash": "0x45c98e7689440ac",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-thoracic-axis": {
+          "slot": 27,
+          "qHash": "0x8813121209c7bba",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-cervical-axis": {
+          "slot": 28,
+          "qHash": "0x746c20017f01c56",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-pubic-symphysis": {
+          "slot": 29,
+          "qHash": "0x8ecb56732db1b3a",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-sacral-promontory": {
+          "slot": 30,
+          "qHash": "0x75d6cb6f05d1503",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acromion": {
+          "slot": 31,
+          "qHash": "0x940ac1c62ec97d7",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-humeral-head": {
+          "slot": 32,
+          "qHash": "0x2d7fd17eeb5cc26",
+          "parentSlot": 31,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-elbow": {
+          "slot": 33,
+          "qHash": "0x3534b8d1a3bbdfa",
+          "parentSlot": 32,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-wrist": {
+          "slot": 34,
+          "qHash": "0x7f896ef84132a02",
+          "parentSlot": 33,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acetabulum": {
+          "slot": 35,
+          "qHash": "0xc2a41cdd7615aae",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-knee": {
+          "slot": 36,
+          "qHash": "0xec6bd1c119a5c94",
+          "parentSlot": 35,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-ankle": {
+          "slot": 37,
+          "qHash": "0xf920d7d58e136ea",
+          "parentSlot": 36,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-foot": {
+          "slot": 38,
+          "qHash": "0x96dd745d006d1f7",
+          "parentSlot": 37,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acromion": {
+          "slot": 39,
+          "qHash": "0xde99d619edfe5ec",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-humeral-head": {
+          "slot": 40,
+          "qHash": "0x3544c609bb4b789",
+          "parentSlot": 39,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-elbow": {
+          "slot": 41,
+          "qHash": "0x844ce33cdefa4d7",
+          "parentSlot": 40,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-wrist": {
+          "slot": 42,
+          "qHash": "0xe11710cf042ab93",
+          "parentSlot": 41,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acetabulum": {
+          "slot": 43,
+          "qHash": "0xca45d9426902f29",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-knee": {
+          "slot": 44,
+          "qHash": "0xb5dd8f8df986487",
+          "parentSlot": 43,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-ankle": {
+          "slot": 45,
+          "qHash": "0x6593318a90eee27",
+          "parentSlot": 44,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-foot": {
+          "slot": 46,
+          "qHash": "0xb69ecf212bb8c4",
+          "parentSlot": 45,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#registered-axial-cranial-spinal-conduit-lumen": {
+          "slot": 47,
+          "qHash": "0xd0777a0c2f754ac",
+          "parentSlot": 5,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-cervical-axis",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#registered-thoracoabdominopelvic-visceral-cavity": {
+          "slot": 48,
+          "qHash": "0xa55709a58e6c55c",
+          "parentSlot": 2,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pelvic-origin",
+          "physicalParentNquin": true
+        }
+      }
+    },
+    "female": {
+      "path": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-crosswalk.10d",
+        "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63",
+        "bytes": 533888
+      },
+      "entries": 49,
+      "nativeRigCoordinates": "Not present in descriptor; use verified Q42 datum extension.",
+      "cbldNquinCount": 150,
+      "addresses": {
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2": {
+          "slot": 0,
+          "qHash": "0x9c7b08e23dddd9",
+          "parentSlot": 65535,
+          "exactStringTable": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame": {
+          "slot": 1,
+          "qHash": "0x9a894f8b93e7c3",
+          "parentSlot": 0,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pelvic-origin": {
+          "slot": 2,
+          "qHash": "0xff46f09cb37c050",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-lumbar-axis": {
+          "slot": 3,
+          "qHash": "0xe6ddd601bce8879",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-thoracic-axis": {
+          "slot": 4,
+          "qHash": "0xec7c35250c853af",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-cervical-axis": {
+          "slot": 5,
+          "qHash": "0xae914da6c0e4327",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pubic-symphysis": {
+          "slot": 6,
+          "qHash": "0x3c713d786b9aad3",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-sacral-promontory": {
+          "slot": 7,
+          "qHash": "0xaea1a84c0fd584a",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acromion": {
+          "slot": 8,
+          "qHash": "0xf65e48558d09566",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-humeral-head": {
+          "slot": 9,
+          "qHash": "0x59a25357115bc93",
+          "parentSlot": 8,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-elbow": {
+          "slot": 10,
+          "qHash": "0x4b4d8e1c833bedd",
+          "parentSlot": 9,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-wrist": {
+          "slot": 11,
+          "qHash": "0x3253584c16ecae9",
+          "parentSlot": 10,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acetabulum": {
+          "slot": 12,
+          "qHash": "0x7fa958b35a62a57",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-knee": {
+          "slot": 13,
+          "qHash": "0xb58a8a246a2589d",
+          "parentSlot": 12,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-ankle": {
+          "slot": 14,
+          "qHash": "0x944830ce0f40d89",
+          "parentSlot": 13,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-foot": {
+          "slot": 15,
+          "qHash": "0x4b49e375e142396",
+          "parentSlot": 14,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-left-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acromion": {
+          "slot": 16,
+          "qHash": "0x9bea44cacf82b7f",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-humeral-head": {
+          "slot": 17,
+          "qHash": "0xe2fa9f14c3a3ace",
+          "parentSlot": 16,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-elbow": {
+          "slot": 18,
+          "qHash": "0xbe1f464dc659002",
+          "parentSlot": 17,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-wrist": {
+          "slot": 19,
+          "qHash": "0xe09d04f6ad35d1a",
+          "parentSlot": 18,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acetabulum": {
+          "slot": 20,
+          "qHash": "0x6a3c90c83953b06",
+          "parentSlot": 1,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-knee": {
+          "slot": 21,
+          "qHash": "0x62e6cc8296e854c",
+          "parentSlot": 20,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-ankle": {
+          "slot": 22,
+          "qHash": "0x68c686d6b53b2c2",
+          "parentSlot": 21,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-foot": {
+          "slot": 23,
+          "qHash": "0x61ec66ef8acf00f",
+          "parentSlot": 22,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-right-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame": {
+          "slot": 24,
+          "qHash": "0xb052a7b5141a3de",
+          "parentSlot": 0,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-pelvic-origin": {
+          "slot": 25,
+          "qHash": "0xe3ffe793dd35fd9",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-lumbar-axis": {
+          "slot": 26,
+          "qHash": "0x45c98e7689440ac",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-thoracic-axis": {
+          "slot": 27,
+          "qHash": "0x8813121209c7bba",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-cervical-axis": {
+          "slot": 28,
+          "qHash": "0x746c20017f01c56",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-pubic-symphysis": {
+          "slot": 29,
+          "qHash": "0x8ecb56732db1b3a",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-sacral-promontory": {
+          "slot": 30,
+          "qHash": "0x75d6cb6f05d1503",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acromion": {
+          "slot": 31,
+          "qHash": "0x940ac1c62ec97d7",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-humeral-head": {
+          "slot": 32,
+          "qHash": "0x2d7fd17eeb5cc26",
+          "parentSlot": 31,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-elbow": {
+          "slot": 33,
+          "qHash": "0x3534b8d1a3bbdfa",
+          "parentSlot": 32,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-wrist": {
+          "slot": 34,
+          "qHash": "0x7f896ef84132a02",
+          "parentSlot": 33,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acetabulum": {
+          "slot": 35,
+          "qHash": "0xc2a41cdd7615aae",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-knee": {
+          "slot": 36,
+          "qHash": "0xec6bd1c119a5c94",
+          "parentSlot": 35,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-ankle": {
+          "slot": 37,
+          "qHash": "0xf920d7d58e136ea",
+          "parentSlot": 36,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-foot": {
+          "slot": 38,
+          "qHash": "0x96dd745d006d1f7",
+          "parentSlot": 37,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-left-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acromion": {
+          "slot": 39,
+          "qHash": "0xde99d619edfe5ec",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-humeral-head": {
+          "slot": 40,
+          "qHash": "0x3544c609bb4b789",
+          "parentSlot": 39,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acromion",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-elbow": {
+          "slot": 41,
+          "qHash": "0x844ce33cdefa4d7",
+          "parentSlot": 40,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-humeral-head",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-wrist": {
+          "slot": 42,
+          "qHash": "0xe11710cf042ab93",
+          "parentSlot": 41,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-elbow",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acetabulum": {
+          "slot": 43,
+          "qHash": "0xca45d9426902f29",
+          "parentSlot": 24,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-frame",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-knee": {
+          "slot": 44,
+          "qHash": "0xb5dd8f8df986487",
+          "parentSlot": 43,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-acetabulum",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-ankle": {
+          "slot": 45,
+          "qHash": "0x6593318a90eee27",
+          "parentSlot": 44,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-knee",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-foot": {
+          "slot": 46,
+          "qHash": "0xb69ecf212bb8c4",
+          "parentSlot": 45,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#female-right-ankle",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#registered-axial-cranial-spinal-conduit-lumen": {
+          "slot": 47,
+          "qHash": "0xd0777a0c2f754ac",
+          "parentSlot": 5,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-cervical-axis",
+          "physicalParentNquin": true
+        },
+        "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#registered-thoracoabdominopelvic-visceral-cavity": {
+          "slot": 48,
+          "qHash": "0xa55709a58e6c55c",
+          "parentSlot": 2,
+          "exactStringTable": true,
+          "parentIRI": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2#male-pelvic-origin",
+          "physicalParentNquin": true
+        }
+      }
+    }
+  },
+  "sections": {
+    "midsagittal-whole-body-datum-oblique-cranial": {
+      "pass_": true,
+      "exactUnscoredControl": false,
+      "label": "Oblique companion through the registered cranial neural conduit",
+      "plane": [
+        0.9015230574682737,
+        0.4327310675847713,
+        0.0,
+        -0.7088134887038554
+      ],
+      "wallTriangles": 6426,
+      "lumenTriangles": 962,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/neural-section-source.10d",
+        "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad",
+        "bytes": 553088
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/midsagittal-whole-body-datum-oblique-cranial.json",
+        "sha256": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85",
+        "bytes": 1334
+      },
+      "positiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.010413329257240877,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              1.58436367,
+              -0.06381523
+            ],
+            [
+              1.69993382,
+              0.04055988
+            ]
+          ],
+          "vertices": 84
+        }
+      ],
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.03452178549290699,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              1.5117697,
+              -0.10687487
+            ],
+            [
+              1.73655542,
+              0.08348532
+            ]
+          ],
+          "vertices": 252
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.025626714099429775,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              1.26811348,
+              -0.07911245
+            ],
+            [
+              1.46870642,
+              0.08910993
+            ]
+          ],
+          "vertices": 144
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.021685041159511732,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              0.82559138,
+              -0.04708005
+            ],
+            [
+              1.21089773,
+              0.03413608
+            ]
+          ],
+          "vertices": 116
+        }
+      ]
+    },
+    "coronal-acromial-acetabular-crosswalk-oblique-thoracic": {
+      "pass_": true,
+      "exactUnscoredControl": false,
+      "label": "Oblique thoracic companion to acromial–acetabular coronal datum",
+      "plane": [
+        0.552344770738994,
+        0.09205746178983235,
+        0.8285171561084911,
+        -0.21273
+      ],
+      "wallTriangles": 15962,
+      "lumenTriangles": 2070,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/thoracic-section-source.10d",
+        "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25",
+        "bytes": 565760
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/coronal-acromial-acetabular-crosswalk-oblique-thoracic.json",
+        "sha256": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859",
+        "bytes": 1345
+      },
+      "positiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.01357453974600643,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.03615167,
+              1.22144389
+            ],
+            [
+              0.14109053,
+              1.35589877
+            ]
+          ],
+          "vertices": 60
+        }
+      ],
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.10865744376219512,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.01708822,
+              0.89490309
+            ],
+            [
+              0.27312265,
+              1.46010899
+            ]
+          ],
+          "vertices": 264
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.01331855101684048,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.01330115,
+              1.57591417
+            ],
+            [
+              0.07861256,
+              1.7216716
+            ]
+          ],
+          "vertices": 106
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 7.023035321489574e-05,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              0.11498659,
+              0.01732131
+            ],
+            [
+              0.13083695,
+              0.02232551
+            ]
+          ],
+          "vertices": 10
+        }
+      ]
+    },
+    "axial-thoracic-pelvic-registration": {
+      "pass_": true,
+      "exactUnscoredControl": false,
+      "label": "Axial abdominopelvic registration at the 985 mm male datum",
+      "plane": [
+        0.0,
+        1.0,
+        0.0,
+        -0.985
+      ],
+      "wallTriangles": 14992,
+      "lumenTriangles": 6422,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/peritoneal-section-source.10d",
+        "sha256": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0",
+        "bytes": 528896
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/axial-thoracic-pelvic-registration.json",
+        "sha256": "87ce5f9b94aa00eca6e889f9eb50088d7f7da44d3435e2b01ae4019d7f44df6d",
+        "bytes": 1298
+      },
+      "positiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0220029785992602,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.08599918,
+              -0.06318074
+            ],
+            [
+              0.08599918,
+              0.10300136
+            ]
+          ],
+          "vertices": 64
+        }
+      ],
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.06433551523369731,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.17064262,
+              -0.11516597
+            ],
+            [
+              0.17064262,
+              0.12300159
+            ]
+          ],
+          "vertices": 112
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.003419297839319346,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              -0.35062627,
+              -0.02820011
+            ],
+            [
+              -0.27778568,
+              0.03207117
+            ]
+          ],
+          "vertices": 56
+        },
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.003419297839308448,
+          "axes": [
+            0,
+            2
+          ],
+          "boundsM": [
+            [
+              0.27778568,
+              -0.02820011
+            ],
+            [
+              0.35062627,
+              0.03207117
+            ]
+          ],
+          "vertices": 56
+        }
+      ]
+    },
+    "midsagittal-whole-body-datum": {
+      "pass_": true,
+      "exactUnscoredControl": true,
+      "label": "Exact median sagittal source control",
+      "plane": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wallTriangles": 5648,
+      "lumenTriangles": 3724,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/neural-section-source.10d",
+        "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad",
+        "bytes": 553088
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/exact/midsagittal-whole-body-datum.json",
+        "sha256": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77",
+        "bytes": 1290
+      },
+      "positiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.029324523868632373,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              0.91999538,
+              -0.04656609
+            ],
+            [
+              1.16599835,
+              0.10300083
+            ]
+          ],
+          "vertices": 120
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.025376824384500955,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              1.02700654,
+              -0.10299953
+            ],
+            [
+              1.71300354,
+              0.04056304
+            ]
+          ],
+          "vertices": 176
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.01908560896364594,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              1.21000842,
+              -0.04781981
+            ],
+            [
+              1.38300801,
+              0.08675258
+            ]
+          ],
+          "vertices": 104
+        }
+      ],
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.17321866457492305,
+          "axes": [
+            1,
+            2
+          ],
+          "boundsM": [
+            [
+              0.82596613,
+              -0.13141982
+            ],
+            [
+              1.75599249,
+              0.12491314
+            ]
+          ],
+          "vertices": 274
+        }
+      ]
+    },
+    "coronal-acromial-acetabular-crosswalk": {
+      "pass_": true,
+      "exactUnscoredControl": true,
+      "label": "Coronal acromial–acetabular teaching datum",
+      "plane": [
+        0.0,
+        0.0,
+        1.0,
+        0.016
+      ],
+      "wallTriangles": 22816,
+      "lumenTriangles": 5094,
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/thoracic-section-source.10d",
+        "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25",
+        "bytes": 565760
+      },
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/exact/coronal-acromial-acetabular-crosswalk.json",
+        "sha256": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131",
+        "bytes": 1297
+      },
+      "positiveContours": [
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.03999805508143302,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.13873452,
+              1.21000842
+            ],
+            [
+              0.13873452,
+              1.37694136
+            ]
+          ],
+          "vertices": 107
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.0393292602699225,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.0950867,
+              0.92279429
+            ],
+            [
+              0.0950867,
+              1.16487406
+            ]
+          ],
+          "vertices": 126
+        },
+        {
+          "enclosedPositiveContour": true,
+          "areaM2": 0.01098264205322967,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.05062432,
+              1.5565705
+            ],
+            [
+              0.05062432,
+              1.71300354
+            ]
+          ],
+          "vertices": 109
+        }
+      ],
+      "otherContours": [
+        {
+          "enclosedPositiveContour": false,
+          "areaM2": 0.49610295313641073,
+          "axes": [
+            0,
+            1
+          ],
+          "boundsM": [
+            [
+              -0.34349524,
+              0.01164589
+            ],
+            [
+              0.34349524,
+              1.75460006
+            ]
+          ],
+          "vertices": 864
+        }
+      ]
+    }
+  },
+  "frameSummary": {
+    "rotation": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "translationM": [
+      0.0,
+      -0.014999999999999902,
+      0.006000000000000002
+    ],
+    "roundTripErrorMaxM": 0.0,
+    "FemaleTargetResidualRMSM": 0.03765030484000704,
+    "FemaleTargetResidualMaxM": 0.0763478879865057
+  },
+  "originalFramePins": {
+    "male": {
+      "member": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+        "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+        "bytes": 562816
+      },
+      "bundle": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+        "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93",
+        "bytes": 7594399
+      }
+    },
+    "female": {
+      "member": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+        "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+        "bytes": 526400
+      },
+      "bundle": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+        "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff",
+        "bytes": 7965063
+      }
+    }
+  },
+  "cavityIriGate": {
+    "pass": true
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+      "bytes": 526400
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff",
+      "bytes": 7965063
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "sha256": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f",
+      "bytes": 12889
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "bytes": 379072
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+      "bytes": 562816
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93",
+      "bytes": 7594399
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "sha256": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce",
+      "bytes": 14954
+    },
+    {
+      "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "sha256": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191",
+      "bytes": 344512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/author.py",
+      "sha256": "862feca7263bb7d65b2ecbf9d7ee92b5e6b1dd56c30b1a8e66eee739f801ae04",
+      "bytes": 62583
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+      "bytes": 48623566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.q42",
+      "sha256": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd",
+      "bytes": 30498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/authorship.n3",
+      "sha256": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422",
+      "bytes": 964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/cavity-iri-gate.json",
+      "sha256": "f79bd4a0f974a2d3c9c9065bae60d6c5f2558b9625169451307c9f47f4408e71",
+      "bytes": 13418
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/compile-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.log",
+      "sha256": "00da44f9e5bde3038fcab99a228967442969aef4fae334a1114dceeb0c525bc9",
+      "bytes": 1094
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/compile-element.log",
+      "sha256": "6e061f22132108bc068fa66cbe7247bc7860845006b1d6579b34ed32573429b5",
+      "bytes": 827
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/crosswalk-graph-rig-address-parity.json",
+      "sha256": "64ba8df8d634aa2a6a7365d7fd0ffbef51f9be5b11402ce555fb1c53a5705afd",
+      "bytes": 217268
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/element.n3",
+      "sha256": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e",
+      "bytes": 157068
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/element.q42",
+      "sha256": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891",
+      "bytes": 30498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/element.shacl.ttl",
+      "sha256": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799",
+      "bytes": 1086
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/element.shex",
+      "sha256": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f",
+      "bytes": 464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+      "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4",
+      "bytes": 572928
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.q42",
+      "sha256": "54dcad91d032d7402307527a32b0a4e2fa070a884c65efd70a4c7bcdc4b485dd",
+      "bytes": 30498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.sdfb",
+      "sha256": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af",
+      "bytes": 344512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/datum-markers.vibe",
+      "sha256": "ed89c02a1cf7848047f3f6f81a2094f1d6108ddd8a034738e72b2dd71b71b72a",
+      "bytes": 15009
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/female-native-crosswalk.vibe",
+      "sha256": "dc067af1c37e3767e19fa336ecbdf23c27b5289ea0d491f3f3964d99fa44a237",
+      "bytes": 131848
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/native-cuts.vibe",
+      "sha256": "67e69afcc46af7ee7832d84025488aba40962bbd4d736fb7bf575c4a52d23440",
+      "bytes": 1812
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/neural.vibe",
+      "sha256": "c5d4a02793fcd41e3c38d9b4bc54887dea853a570e9175516b0bfb3ce95d4135",
+      "bytes": 191738
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/peritoneal.vibe",
+      "sha256": "794e257a0b4223e496eaa8a53f025ed077bc48d5eee0cc9bb952761ca5f7921c",
+      "bytes": 177443
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authoring/thoracic.vibe",
+      "sha256": "dd6cf580538fb64bbd0ea9ed3158e09576aa950b600e503457cbd25d17eb073e",
+      "bytes": 177439
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/authorship.n3",
+      "sha256": "8a569a9c2613f35b9fe5dc344f2184848ce3cbc72cd85c26483056d0638f5422",
+      "bytes": 964
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/exact/coronal-acromial-acetabular-crosswalk.json",
+      "sha256": "c71f85055d70e1a1b1e6e2bd1dfea68aa58b5822a1beda39890e3b6c24a06131",
+      "bytes": 1297
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/exact/midsagittal-whole-body-datum.json",
+      "sha256": "766e15fb4b3c89bddc9d3806b1103f8fa9d7a23c5202f824535de7a2aa0f7e77",
+      "bytes": 1290
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/native-cavity-connectivity.json",
+      "sha256": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c",
+      "bytes": 3806
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/native-datum-marker-display-registration.json",
+      "sha256": "6649eb31aea5aa0dc95a0a448f5e957c2564a3408f034f2e7549c9f37433a44e",
+      "bytes": 16699
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/source-frame-registration.json",
+      "sha256": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea",
+      "bytes": 60578
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/diagnostics/whole-male-field-landmark-coverage.json",
+      "sha256": "6b48ee836b50c469ad47b05a9d48948e04e0e03e76b2f2d4a59d29d05736dd35",
+      "bytes": 13959
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/element.n3",
+      "sha256": "33bb2dbbb67f2e534f6f7faabc0adce98d463af8e99c71ac31608f3ab335bc9e",
+      "bytes": 157068
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/element.q42",
+      "sha256": "a8711929a67b6e1a8d07d289accbd26572600de4b078758eb781b94ccd488891",
+      "bytes": 30498
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/element.shacl.ttl",
+      "sha256": "fc7f33431693361f93b2cecacc1e97e9296024ff355f208905c88fd0fbe59799",
+      "bytes": 1086
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/element.shex",
+      "sha256": "a143f8618159a9d5df71ac11bca59e51423eb64d74f344c5bcfd98e66e75551f",
+      "bytes": 464
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/datum-markers/female-source-datum-markers.10d",
+      "sha256": "f1b10c14f0506d30ff56f113d2c509fc9693c335999248ac1a34a07993f01a7c",
+      "bytes": 124416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/datum-markers/female-source-datum-markers.png",
+      "sha256": "012f5aa831aad01797838cdce2170c4fff3670841d6b4d346ceea34e337ebba3",
+      "bytes": 8488
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/datum-markers/male-source-datum-markers.10d",
+      "sha256": "6a26a9c8f5cea9ef05de6955442c928ca45e535365770d008d867c35680697d8",
+      "bytes": 124352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/datum-markers/male-source-datum-markers.png",
+      "sha256": "3b97bd1fdb3e15fd3e570f6434cd6fc11a56275de0132d13aa3a9b1cc9e1d55c",
+      "bytes": 8465
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-crosswalk.10d",
+      "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63",
+      "bytes": 533888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-pre-rig.10d",
+      "sha256": "cc47f31e039ad82467a41ac88e381db5a1cd098b96e9812b36566366b15448bc",
+      "bytes": 514048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-whole-trunk-field.sdfb",
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "bytes": 379072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/bilateral-limb-registration-display.10d",
+      "sha256": "7f8e2b8ac5c8f672169cd4317a400374f9929afdc4cce8152d840dba414710e3",
+      "bytes": 184384
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/left-lower-limb.10d",
+      "sha256": "eb37864e8ea6c4087be62f68cfa6b51d344d47cc438d6816592e6c41f4de1402",
+      "bytes": 34304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/left-upper-limb.10d",
+      "sha256": "19c7a2445527a2c7b22ceb099f5e90993778a3cd9e8a5a486f447746263d0272",
+      "bytes": 33920
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/registration-measurements.json",
+      "sha256": "2801667495a4045617940af6f7fe80b3583b461944df3cef18b416ef771dacb3",
+      "bytes": 2177
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/right-lower-limb.10d",
+      "sha256": "d1b6f5dbc56bdc5ea7a99ccd91af313697515076cdff2aecea0ceee68a205e56",
+      "bytes": 34304
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-registration/right-upper-limb.10d",
+      "sha256": "27a4db2c79bbcd2be103ad090b79fbbeb14b4337add44c8867ece5e44b5f8aa9",
+      "bytes": 33664
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+      "bytes": 526400
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "sha256": "238b0f6698d13aad236d260f7fe07cf4093e72a9f843bd97c18227560ddf10ff",
+      "bytes": 7965063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "sha256": "a7ab26750c1abc331fb222fe7bd712f216c8d5a45c0f0dec11dc29477565996f",
+      "bytes": 12889
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+      "bytes": 379072
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+      "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+      "bytes": 562816
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.hmc",
+      "sha256": "4bebf0ebbc370497c15bea9441f12664299aaad26b1589d5937cdd49652a2d93",
+      "bytes": 7594399
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.q42",
+      "sha256": "1d491419f0cd49f9c9f2ffa694e7772c6611332caf688bb30831a1f21207d7ce",
+      "bytes": 14954
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.sdfb",
+      "sha256": "4161734c8f250f750f30d8d37a147c7a3d802d6f3f9c8e914c2696d52eb65191",
+      "bytes": 344512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/female-element.n3",
+      "sha256": "5b5768c3edb925e7d8379d9e8972107c3b3bdeda484b4cfefc620e243e5e389a",
+      "bytes": 25603
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/original/male-element.n3",
+      "sha256": "4f449619f1669085fc1b74f04273a5fb18f327ca95f79a0346f20eaf3add9598",
+      "bytes": 25314
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/manifest.q42.yaml",
+      "sha256": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d",
+      "bytes": 2568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/neural-section-source.10d",
+      "sha256": "cb5eb78c51d15e9452020ea1d2093de11189e0fe9fc48e16ca9bf976c77ee2ad",
+      "bytes": 553088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/neural.sdfb",
+      "sha256": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af",
+      "bytes": 344512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/ontology-labels.json",
+      "sha256": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba",
+      "bytes": 2521
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/partonomy-rules.n3",
+      "sha256": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420",
+      "bytes": 389
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/peritoneal-section-source.10d",
+      "sha256": "1ac8d298136795b5846da0408e8e606fdc9862044de1f3afafd92ac68f8ff1e0",
+      "bytes": 528896
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/peritoneal.sdfb",
+      "sha256": "e3e2d3f9d7bdfa8540a1010588e9e2ba352967243a52e9f6817bbd84be65b264",
+      "bytes": 320320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/axial-thoracic-pelvic-registration.json",
+      "sha256": "87ce5f9b94aa00eca6e889f9eb50088d7f7da44d3435e2b01ae4019d7f44df6d",
+      "bytes": 1298
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/coronal-acromial-acetabular-crosswalk-oblique-thoracic.json",
+      "sha256": "3e0e724d05aa99ea9795942964370067763b5179b45275006924ffd47bdae859",
+      "bytes": 1345
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/sections/midsagittal-whole-body-datum-oblique-cranial.json",
+      "sha256": "f46f3b9a88608c3550368b14e3ca229c521955cc9ae41bf20464146679cd1c85",
+      "bytes": 1334
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/species.md",
+      "sha256": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527",
+      "bytes": 2706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/thoracic-section-source.10d",
+      "sha256": "c9c27911f3d460b7f91cd415afb267bd6490a961ce87d59dcbfdb423a3ac6e25",
+      "bytes": 565760
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/thoracic.sdfb",
+      "sha256": "3c9f5d763e3cda364486566b0de3d1726d7edcd72279fb0b02de2080db64be20",
+      "bytes": 357184
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/manifest.q42.yaml",
+      "sha256": "ad479548e5f37d78bc0ba614dac0f010f3dafc21237df1bea032458e2d1b735d",
+      "bytes": 2568
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-cranial-cavity-uberon.log",
+      "sha256": "49ad6e8c3f0efb442016594a65417b6f107d6f4381b76775410078e42686b878",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-cranial-cavity.log",
+      "sha256": "ef12fa6b979cd800d8966fa70a20cb38257c2a62adba852cc7ed0ddc2a7f7976",
+      "bytes": 234
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-labels.json",
+      "sha256": "850ed340dbe9c26e372e3280d40d877b0585066d60124365bc4d6968d699a7ba",
+      "bytes": 2521
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-peritoneal-cavity.log",
+      "sha256": "014d6aac5dc47d19898423551115d570edff95e71ddd0963c1b740ac03975912",
+      "bytes": 240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-thoracic-cavity-uberon.log",
+      "sha256": "b6d93ed2a6c67369c9246ec56002de9974074b5fc327ebc0e03b59e1d3773016",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-thoracic-cavity.log",
+      "sha256": "654c18cca4b7463dc3419fa41dacbf49bc891f0c3c4f3f4a54b7bcc2870474de",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-vertebral-canal-uberon.log",
+      "sha256": "2977c7e9b531896accda619a5a1a015114f47ab73c7cf8776d98bf44fcfb2526",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/ontology-vertebral-canal.log",
+      "sha256": "f4f14c0397a6a8c30277de0a2ad630ae37d2e1479f87764ebb73de65b0d68acd",
+      "bytes": 236
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/partonomy-rules.n3",
+      "sha256": "efa9f7919cc8da98b15f5963111278bfe6c2aa5ab63f4255f5f904f922242420",
+      "bytes": 389
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/physical-skl2-cbld-frames.json",
+      "sha256": "46c29df146c044b47201d77297f81b07bc7139ad4633a93d5d78a678f32f8c1e",
+      "bytes": 54501
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "dbac2dd36f50b806f1eb020200fc0d9da0999c687e13b1527c0b7e3af76941c3",
+      "bytes": 361992
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview/index.html",
+      "sha256": "2661b0721044a28a1cf69f96a5214804ade92b48f0b429bf6efc4fe3d76cb1d5",
+      "bytes": 1340323
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview/review-receipt.json",
+      "sha256": "ab86597c7e0eed038c122541f43f1f802a083d7902f9fcd741687ad5003bfd6b",
+      "bytes": 3914
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "fb6db9a5c24cd11a4693b71c99faae390ff40338aa2e1325f403c04788851aee",
+      "bytes": 250930
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "6b88cc519545db964605f40e0af90be52b0b66b790f899515006ac3af0d392c6",
+      "bytes": 375077
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/preview.log",
+      "sha256": "151400c4490c34a98d989811e7f09876ba92949a23767415b6cdd60fc4ed16cf",
+      "bytes": 124
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/produce.log",
+      "sha256": "3285cf27f7eca75bc72cae65a4a608c981d1b518ce49a60de556ca610a7f282c",
+      "bytes": 414
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/reopen.log",
+      "sha256": "e2574aeff46c375809da9701bb859d3666f5e98ba403a2b01f10ff5a060e354f",
+      "bytes": 428
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/source.vibe",
+      "sha256": "02260d1da67c966f9328628856d3c06bf0a7aad044716d7db007bbe7c6e60e5e",
+      "bytes": 5241
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-cavities.log",
+      "sha256": "de0e66cc46e66aa49bcbac0cdd34b6148b18794a3f1fce6b470f4682efa58406",
+      "bytes": 1197
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-forward.log",
+      "sha256": "6d1191227fd0a9749d062f0c4eeef141202c48f5db3c0330986e6f1a39b14b05",
+      "bytes": 39279
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-pairs.log",
+      "sha256": "566551daf0f901d728fa7609e4371a53e13a7051def98733516550bbf5120dc4",
+      "bytes": 25967
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-reverse.log",
+      "sha256": "d0954138a96123c244d5ae92faec35ac55b4e742d51c86914f50999e0f539f2e",
+      "bytes": 19559
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2-sections.log",
+      "sha256": "5e80f2ab539d5fb88674a304b14511a23a312429e467e0f0838b2dad75efc7a1",
+      "bytes": 3479
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-element-cavities.log",
+      "sha256": "cc7235614300695c84672cf885f7d11c867c3324f0da677b1c6892b1b58c2161",
+      "bytes": 1108
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-element-forward.log",
+      "sha256": "44196bcac6b87bb05030456fc9d412c0d6607b6003fe913bf984e29fb8aecbbf",
+      "bytes": 39190
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-element-pairs.log",
+      "sha256": "952b2397a7fef02190449e66c032a8285e90a1029a306795262167f6c72b7ebc",
+      "bytes": 25878
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-element-reverse.log",
+      "sha256": "d768c39e58f437a31ae15c957a2774ae9b4118c4667c67f3a4748e527b01857d",
+      "bytes": 19470
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/sparql-element-sections.log",
+      "sha256": "5fea914654f2f0b2a82fc0f06201ba8b1942584d91bcaf7f5ea808a3d0597c1c",
+      "bytes": 3390
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/species.md",
+      "sha256": "0737163cac221b158fcd51ea7f7764ef7bf738ea8b7ca377acad3ea20266e527",
+      "bytes": 2706
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/strict/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.hmc",
+      "sha256": "1b17893c4cf3d095102d052a34f63d2b06493391f261a6d93ba5dbcf2afcd1be",
+      "bytes": 48623566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/validate.log",
+      "sha256": "8045e048eee31d52f64dfcb6652099e5c5c7339643322fdb8ffbab5950dfed52",
+      "bytes": 7332
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/validation-receipt.json",
+      "sha256": "4ec5eda18abc4536a0023fae280cac84bcb45ca12b4769b24bec0f1c505fa41e",
+      "bytes": 3898
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/verify.log",
+      "sha256": "e140af409f27374ff004fb36791a64e31be22a1e3464fcf797afacea9f16d76c",
+      "bytes": 3267
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/female-native-registered-preview/front-view-assumed.png",
+      "sha256": "7a427a08fcd4a341323d7265c902e6a1a0380f4b5526af30a584246489a45a86",
+      "bytes": 343858
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/female-native-registered-preview/side-view-assumed.png",
+      "sha256": "1cf0ae0f45a6cfb6977e6ab1e6cc60195341a56067a28b8f7277079b7b219176",
+      "bytes": 234165
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/female-native-registered-preview/three-quarter-view-assumed.png",
+      "sha256": "66540438fd2ec33e9212f68f275791ba1a2c9dbfa06d583c80cb81b00b64696c",
+      "bytes": 365856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/native-cavity-connectivity.json",
+      "sha256": "aec5e67e14f256e0930b5a38fbb2853bee980d9eb2b76e2fd9e7f3279e01ec5c",
+      "bytes": 3806
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/source-frame-registration.json",
+      "sha256": "3d30a3dddfca39afbd49bf575571a7eaf7dc83ef0b457204414efe2891784cea",
+      "bytes": 60578
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/female-exact-field-preservation.json",
+      "bytes": 2872,
+      "sha256": "e1d3390faba405c6fcf9686d85832bae1bd44857817b9cbd9d9db3b573029848"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/two-frame-native-state-parity.json",
+      "bytes": 2641,
+      "sha256": "da22f70f8ba1f6994c3827890c9a7788e53a49f9ed4033946263a0ccc8b25e55"
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/native-a/independent-primary-geometry-probe/triangle-crossings.json",
+      "bytes": 383,
+      "sha256": "25e04d72e4e03ef3c609918d1326e358cfd0166db8703d48c07bde30a81acfc3"
+    }
+  ],
+  "scope": [
+    "Exact source-mesh identity and native full-body 56³ coverage on the integrated male state.",
+    "Retained female registered native trunk with its exact four companion limb leaves and full registered display. Female field covers its original trunk; assembly collection retains limb context.",
+    "Two semantic registration targets; the axial conduit is separate from visceral region. The visceral target retains two genuinely separate physical source compartments, thoracic and abdominopelvic.",
+    "Native physical SKL2 slots and CBLD graph identify both frame state trees. Exact coordinates and named surface witnesses are Q42 extension data, without a native joint XYZ field.",
+    "Posture and sex-specific shape are two authored reference fixtures. Rigid residuals quantify inter-reference correspondence and do not imply clinical alignment or a validated population transformation."
+  ],
+  "exactTwoStateNativeMeshParity": {
+    "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "male": {
+      "riggedState": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.10d",
+        "sha256": "f55a2d49150ad009e6ac1b34f5980bc6b1b2a7f9c33426177de1a78c408310b4",
+        "bytes": 572928
+      },
+      "actualExportedField": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2.sdfb",
+        "sha256": "ccf45d0371fa437b82dcb0ba44f4435d72157ce34f744341d4ea97f472b4f7af",
+        "bytes": 344512
+      },
+      "originalGeometry": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-male-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+        "sha256": "723ff8d8592a49bd9cc7dab97e3fa0ead997d551cbd7b306be361d582857713f",
+        "bytes": 562816
+      },
+      "exactNativeMeshChunkSHA256": "2d9a1262b544a3628c4f6251d9972a1be438303d98c4190aeb7b957ef4fe3ab2",
+      "originalMeshChunkIdentical": true,
+      "fieldEmbeddedAndExternallyIdentical": true
+    },
+    "female": {
+      "riggedState": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-crosswalk.10d",
+        "sha256": "ae153f4fc58d0dec415141d79a4df91a9fbc5097995faa61ee9900fa7c413e63",
+        "bytes": 533888
+      },
+      "actualExportedField": {
+        "path": "C:/github/synth/production/anatomy-wave67/adult-frames-crosswalk-r2/canonical/export/frames/female-native-whole-trunk-field.sdfb",
+        "sha256": "b56d5558434803c86b617604802d4b89ad29243d9dda02a906729b1c1f26f832",
+        "bytes": 379072
+      },
+      "originalGeometry": {
+        "path": "C:/github/anatomy/working/medical-atlas/production-wave-62/evidence/packages/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope-r1/adult-female-registered-axial-pelvic-thoracic-and-limb-reference-envelope.10d",
+        "sha256": "e01d120434e01815de6e2e3ca5f83b32e114c349d764e4c3b18f183378b2f738",
+        "bytes": 526400
+      },
+      "exactNativeMeshChunkSHA256": "b1f853010ed29a68759f93d3941283e26f803f1a890140a77ea8d24c946015e3",
+      "originalMeshChunkIdentical": true,
+      "fieldEmbeddedAndExternallyIdentical": true
+    }
+  },
+  "primarySurfaceCrossingMetrology": {
+    "properCrossings": 0,
+    "testedPairs": 30842
+  }
+}

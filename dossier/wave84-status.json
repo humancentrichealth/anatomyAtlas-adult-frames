@@ -1,0 +1,9 @@
+{
+  "job": "ADULT-FRAMES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:body:adult-reference:adult-female-and-male-registered-whole-body-skeletal-visceral-coordinate-crosswalk-envelope-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "The retained adult male and female skeletal and visceral crosswalk compares registered whole-body reference charts. Each label points to its own source witness and region.",
+  "openScope": "Donor-level correspondence, population bounds and unresolved expert registration require further review.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave67\\adult-frames-crosswalk-r2"
+}
